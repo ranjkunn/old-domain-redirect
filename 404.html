@@ -6,7 +6,9 @@
 <title>This site has moved to ranjkunn.github.io</title>
 <link rel="canonical" href="https://ranjkunn.github.io/">
 <script>
-location.replace("https://ranjkunn.github.io" + location.pathname + location.search + location.hash);
+// Two pages of the old site have other names here.
+var renamed = {"/home": "/", "/codes": "/software.html"};
+location.replace("https://ranjkunn.github.io" + (renamed[location.pathname] || location.pathname) + location.search + location.hash);
 </script>
 <noscript><meta http-equiv="refresh" content="0; url=https://ranjkunn.github.io/"></noscript>
 </head>
